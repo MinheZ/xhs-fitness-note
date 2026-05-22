@@ -1,0 +1,22 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical single-action anatomical coaching illustration
+Primary request: Create one large single-frame image of the bottom position of a bodyweight Bulgarian split squat, emphasizing transparent muscle relationships and force lines.
+
+Scene/backdrop: clean bright home-gym or studio, plain light background, one stable low bench behind the subject, no weights, no brand logos.
+
+Subject: one gender-neutral 3D athletic training mannequin in the controlled bottom position. Rear foot top rests lightly on the bench. Front foot is fully planted with heel down. Front knee is bent and aligned with the toes. Front hip is flexed. Torso slightly forward with neutral spine. Pelvis mostly level, not rotated open.
+
+Anatomical overlay: semi-transparent, non-gory, educational muscle layers. Make front-leg quadriceps the clearest highlighted muscle because it extends the knee during ascent. Make front-side gluteus maximus strongly highlighted because it extends the hip. Show gluteus medius/minimus at the outer hip as stabilizers, adductors on the inner thigh as support, hamstrings and calf muscles as dynamic stabilizers, and core stabilizers around the trunk.
+
+Force and guide lines: add a strong upward ground-reaction-force arrow from the front foot. Add blue hip-knee-foot alignment line. Add curved arrows at the front knee and hip indicating the next action is knee and hip extension upward. Keep all guides label-free.
+
+Composition: one mannequin only, full body, side-front 45-degree view, front leg prominent and large, bench clearly visible behind, no cropping, generous empty space for later Chinese annotations. No text in the image.
+
+Style: polished sports medicine education poster, virtual anatomical fitness dummy, clean transparent muscle visualization, professional coaching diagram.
+
+Lighting: even soft studio lighting.
+Palette: white/gray background, target muscles muted red/orange, stabilizers soft purple/blue, posture guide lines blue.
+
+Constraints: anatomically plausible, no excessive depth, front heel grounded, knee tracks with toes, rear foot passive, neutral spine, self-weight only, no equipment, no gore, no watermark.
+
+Negative: four-panel layout, multiple mannequins, photorealistic skin, horror transparent skin, blood, exposed bones, organs, dumbbells, barbell, kettlebell, knee collapsing inward, heel lifted, rounded back, severe lumbar arch, rear foot pushing, text artifacts, extra limbs.

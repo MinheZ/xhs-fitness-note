@@ -1,0 +1,4 @@
+interface:
+  display_name: "健身动作小红书发布"
+  short_description: "生成严谨健身动作小红书图文素材封面与发布图完整工作流"
+  default_prompt: "使用 $xhs-fitness-note-publisher 为一个健身动作生成严谨的小红书图文素材和发布图。"

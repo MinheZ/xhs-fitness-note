@@ -1,0 +1,12 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical educational illustration
+Primary request: Create an accurate educational anatomical overlay image for the Romanian deadlift top/start position.
+Scene/backdrop: clean bright gym studio, plain light background, no brand logos, no mirror clutter.
+Subject: one athletic adult human figure, side view, standing tall holding a barbell at thigh level, feet hip-width, knees slightly bent, spine neutral, neck aligned with spine.
+Style: polished semi-realistic sports medicine illustration, simplified transparent muscle overlay, clean anatomy, non-gory, professional coaching poster.
+Composition: full body side view, generous margins for later Chinese annotations, barbell close to the thighs, arrows showing hip hinge preparation and neutral spine line.
+Lighting: even soft studio lighting.
+Palette: neutral white/gray background, muscles highlighted in muted red/orange, correct posture guides in blue.
+Text: no text in the image. Leave blank space for labels to be added later.
+Constraints: anatomically plausible proportions, show gluteus maximus and hamstrings subtly highlighted, no exaggerated bodybuilding physique, no injury depiction, no gore, no watermark.
+Negative: rounded back, deep squat posture, barbell away from body, hyperextended neck, sexualized pose, text artifacts, brand logos.

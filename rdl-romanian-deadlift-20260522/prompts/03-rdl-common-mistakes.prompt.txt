@@ -1,0 +1,12 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical educational comparison
+Primary request: Create a clean educational comparison image showing three common Romanian deadlift mistakes.
+Scene/backdrop: plain light background, minimal gym floor, no brand logos.
+Subject: three small side-view panels of the same athletic adult human figure holding a barbell: panel 1 rounded back during descent, panel 2 movement turned into a squat with knees too far forward, panel 3 barbell drifting too far away from legs.
+Style: polished semi-realistic coaching illustration, not photorealistic, clear posture guide lines, professional fitness education.
+Composition: three equal vertical panels in one image, each with red warning guide marks and enough empty space for later Chinese labels. Use simple X marks or red lines only, no written words.
+Lighting: even soft studio lighting.
+Palette: neutral white/gray background, red warning marks, subtle blue body alignment reference.
+Text: no text in the image. Do not draw English or Chinese labels.
+Constraints: clearly recognizable mistakes, non-gory, anatomically plausible, no sexualized pose, no brand logos, no watermark.
+Negative: correct-only pose, medical injury depiction, exaggerated pain, messy background, text artifacts, unreadable labels.

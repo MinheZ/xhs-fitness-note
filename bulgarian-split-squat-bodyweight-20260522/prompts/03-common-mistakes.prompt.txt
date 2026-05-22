@@ -1,0 +1,25 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical educational comparison
+Primary request: Create a clean four-panel comparison image showing common mistakes in a bodyweight Bulgarian split squat, using a virtual training mannequin with simple muscle and joint overlays.
+
+Scene/backdrop: plain light studio background, minimal floor, one stable low bench or small stool in each panel, no weights, no brand logos.
+
+Subject: four small panels of the same gender-neutral athletic 3D training mannequin performing a bodyweight Bulgarian split squat with the rear foot on a bench. Use mannequin/anatomical fitness dummy style, not a real human photo.
+
+Panel 1 mistake: front knee collapses inward toward the midline during descent. Add red warning line from hip to knee to foot showing the knee is not tracking with the toes. Show front hip stabilizer muscles faintly stressed in red.
+Panel 2 mistake: front foot too close to the bench, causing cramped stance and excessive forward knee travel with poor control. Show red stress marks around the front knee area, but do not imply guaranteed injury.
+Panel 3 mistake: rear foot pushes hard into the bench to bounce upward. Show red arrow from the rear foot into the bench and a faded front-leg muscle overlay to imply the front leg is not doing enough work.
+Panel 4 mistake: torso collapses forward with rounded lower back and pelvis rotating. Show red curved warning mark along the trunk and pelvis, with muted warning color around the low back to show possible compensation.
+
+Style: polished coaching illustration, 3D virtual mannequin, simplified non-gory anatomical overlays, clear posture guide lines, professional fitness education.
+
+Composition: four equal panels in one 4:5 vertical image, full body visible in every panel, enough empty space for later Chinese labels. Use red warning lines, red X marks, arrows, and simple joint guide lines only. No text in the image.
+
+Muscle overlay: keep overlays simplified. Use red/orange for the intended front-leg target muscles only where useful, and red warning highlights for poor alignment or compensation. Avoid graphic medical injury visuals.
+
+Lighting: even soft studio lighting.
+Palette: neutral white/gray background, red warning marks, blue correct alignment references when needed, muted red/orange muscles.
+
+Constraints: mistakes must be recognizable but not extreme or grotesque, rear foot on bench in all panels, no external weights, no text, no gore, anatomically plausible, professional educational tone.
+
+Negative: correct-only pose, injury gore, torn ligaments, pain face, photorealistic human skin, sexualized pose, messy gym, text artifacts, English words, Chinese words, brand logos, watermark, extra limbs, missing limbs, impossible joint angles, dumbbells, barbell, kettlebell.

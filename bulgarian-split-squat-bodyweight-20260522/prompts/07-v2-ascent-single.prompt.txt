@@ -1,0 +1,22 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical single-action coaching illustration
+Primary request: Create one large single-frame image of the ascent phase of a bodyweight Bulgarian split squat, using a virtual anatomical training mannequin and clear force-line visualization.
+
+Scene/backdrop: clean bright home-gym or studio, plain light background, one stable low bench behind the subject, no weights, no brand logos.
+
+Subject: one gender-neutral 3D athletic training mannequin rising from the bottom position. Rear foot top rests lightly on the bench and stays passive. Front foot is planted. Front knee and front hip are extending. Torso is controlled, slightly inclined, spine neutral, pelvis level.
+
+Anatomical overlay: semi-transparent non-gory muscle visualization. Strongly highlight front-leg quadriceps and front-side gluteus maximus in muted orange/red to show main effort during ascent. Highlight gluteus medius, adductors, calf stabilizers, hamstrings, and core stabilizers more subtly.
+
+Force and guide lines: show a strong upward arrow from the front foot through the front knee and hip. Add curved arrows at front knee and hip showing extension. Add a small red crossed-out arrow near the rear foot to imply the rear foot should not push off the bench, using symbol only and no text.
+
+Composition: one mannequin only, full body, side-front 45-degree view, large figure occupying most of the vertical frame, no cropping, blank space for later Chinese annotations. No text in the image.
+
+Style: polished sports medicine education poster, virtual anatomical fitness dummy, clean 3D illustration, professional coaching diagram.
+
+Lighting: even soft studio lighting.
+Palette: white/gray background, main muscles muted red/orange, stabilizers purple/blue, blue force and alignment lines, small red warning symbol near rear foot.
+
+Constraints: anatomically plausible, self-weight only, no equipment, front heel remains grounded, knee tracks with toes, rear foot passive, neutral spine, no gore, no watermark.
+
+Negative: four-panel layout, multiple mannequins, photorealistic human skin, blood, organs, dumbbells, barbell, kettlebell, rear foot pushing strongly, knee collapse, rounded back, text artifacts, brand logo, extra limbs, impossible joints.

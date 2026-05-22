@@ -1,0 +1,22 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical single-action coaching illustration
+Primary request: Create one large single-frame image of the start position for a bodyweight Bulgarian split squat, using a virtual athletic training mannequin with transparent anatomical muscle overlays.
+
+Scene/backdrop: clean bright home-gym or studio, plain light background, one stable low bench behind the subject, no weights, no brand logos, no mirror clutter.
+
+Subject: one gender-neutral 3D athletic training mannequin, non-photographic. The rear foot top rests lightly on the bench. The front foot is flat on the floor and visually dominant. Torso upright, ribs stacked over pelvis, pelvis level, spine neutral, arms lightly forward for balance.
+
+Anatomical overlay: semi-transparent non-gory muscle visualization. Subtly highlight front-leg quadriceps and gluteus maximus in muted orange to show the primary muscles that will work during the movement. Show gluteus medius, adductors, calf stabilizers, and core stabilizers faintly in blue-purple.
+
+Force and guide lines: add clear blue alignment line from front hip through front knee to front foot. Add a soft upward ground-reaction-force arrow starting from the front foot. Add a small label-free visual cue showing the rear foot is passive on the bench.
+
+Composition: one mannequin only, full body, side-front 45-degree view, the figure fills most of the vertical frame without cropping, generous margins for later Chinese annotations. No text in the image.
+
+Style: polished sports medicine education poster, virtual anatomical fitness dummy, clean 3D illustration, professional coaching diagram.
+
+Lighting: even soft studio lighting.
+Palette: white/gray background, muted orange main muscles, blue-purple stabilizers, blue guide lines.
+
+Constraints: anatomically plausible, rear foot on bench, front foot flat, self-weight only, no equipment in hands, no excessive transparency horror effect, no text, no watermark.
+
+Negative: four-panel layout, multiple mannequins, photorealistic skin, blood, exposed organs, dumbbells, barbell, kettlebell, front knee collapse, rounded back, twisted pelvis, unstable chair, text artifacts, extra limbs, malformed feet.

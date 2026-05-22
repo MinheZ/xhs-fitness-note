@@ -1,0 +1,25 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical educational illustration
+Primary request: Create a four-panel movement sequence for a bodyweight Bulgarian split squat, using a virtual athletic training mannequin with transparent anatomical muscle overlays.
+
+Scene/backdrop: clean bright home-gym or studio space, plain light background, one stable low bench or small stool behind the subject, no weights, no brand logos, no mirror clutter.
+
+Subject: one gender-neutral athletic training mannequin, same figure repeated across four panels. The rear foot is resting on the bench with the top of the foot down, front foot flat on the floor, front leg doing the work. Use a realistic but non-photographic 3D mannequin style.
+
+Panel 1 start position: upright split stance, rear foot on bench, front foot flat, torso tall with ribs stacked over pelvis, pelvis level, arms relaxed or lightly in front for balance.
+Panel 2 controlled descent: front hip and front knee flex together, front knee tracks in the same direction as the toes, torso slightly inclined but spine neutral.
+Panel 3 bottom position: controlled depth, front heel stays down, pelvis remains mostly level, rear foot passive on the bench, no knee collapse.
+Panel 4 ascent: front foot pushes into the floor, front knee and hip extend, torso returns upward without bouncing from the rear foot.
+
+Anatomical overlay: use semi-transparent, non-gory muscle visualization. Highlight the front-leg quadriceps and gluteus maximus most strongly in warm red/orange. Highlight gluteus medius/minimus, adductors, hamstrings, calf stabilizers, and core stabilizers subtly in muted purple/blue. Show force arrows from the front foot into the floor and upward through the front leg.
+
+Style: polished sports medicine education poster, virtual mannequin/anatomical fitness dummy, clean 3D illustration, clear joint positions, professional coaching diagram.
+
+Composition: four equal vertical panels in one 4:5 image, full body visible in each panel, generous blank space for later Chinese annotations, simple blue alignment guide from hip through knee to foot in each panel. No text in the image.
+
+Lighting: even soft studio lighting.
+Palette: neutral white/gray background, muscles in muted red/orange and purple, posture guides in blue, warning-free instructional tone.
+
+Constraints: anatomically plausible proportions, exactly one mannequin per panel, one bench or stool per panel, rear foot on bench, no external weights, front foot remains flat, no excessive depth, no exaggerated bodybuilding physique, no sexualized pose, no injury depiction, no gore, no watermark.
+
+Negative: photorealistic human skin, horror transparent skin, blood, exposed organs, dumbbells, barbell, kettlebell, rear foot pushing hard into bench, front knee collapsing inward, rounded back, twisted pelvis, unstable tall chair, text artifacts, English labels, Chinese labels, brand logos, extra limbs, missing limbs, malformed hands or feet.

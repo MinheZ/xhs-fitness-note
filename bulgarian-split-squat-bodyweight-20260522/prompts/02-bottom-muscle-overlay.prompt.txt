@@ -1,0 +1,22 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical anatomical coaching illustration
+Primary request: Create an accurate bottom-position educational image for a bodyweight Bulgarian split squat, emphasizing the muscle force relationship through a transparent virtual training mannequin.
+
+Scene/backdrop: clean bright studio or home-gym floor, plain light background, one stable low bench or small stool behind the subject, no weights, no brand logos.
+
+Subject: one gender-neutral athletic 3D training mannequin in the bottom position of a Bulgarian split squat. Rear foot top rests lightly on the bench. Front foot is fully planted. Front knee is bent and tracks in line with the toes. Front hip is flexed. Torso is controlled with a slight forward inclination and neutral spine. Pelvis is mostly level, not rotated open.
+
+Anatomical overlay: semi-transparent mannequin body with simplified, non-gory muscle layers visible. Make the front-leg quadriceps prominent because it extends the knee during ascent. Make the front-side gluteus maximus prominent because it helps extend the hip during ascent. Show gluteus medius and gluteus minimus on the front-side hip as lateral pelvic stabilizers. Show adductors as inner-thigh support. Show hamstrings and calf muscles as dynamic stabilizers, not the main highlighted targets. Show core stabilizers subtly around the trunk.
+
+Force and posture guides: add a blue line showing front foot, knee, and hip alignment; add a ground reaction force arrow from the front foot upward; add a small curved arrow at the hip and knee to indicate hip and knee extension on the way up. Use visual symbols only, no written words.
+
+Style: polished sports medicine education poster, 3D virtual anatomical fitness dummy, clean transparent muscle visualization, professional coaching diagram, not a real photo.
+
+Composition: full body side-front 45-degree view, enough space around the figure for later Chinese labels, bench clearly visible behind, front leg visually dominant, rear leg passive and relaxed on the bench.
+
+Lighting: even soft studio lighting.
+Palette: white/gray background, main target muscles in muted red/orange, stabilizers in soft purple/blue, posture guide lines and arrows in blue.
+
+Constraints: anatomically plausible, non-gory, educational rather than medical diagnosis, self-weight only, no equipment in hands, clear bench support, front heel on floor, controlled depth, neutral spine, no knee valgus, no excessive lumbar arch.
+
+Negative: blood, exposed bones, organs, horror anatomy, photorealistic skin texture, bodybuilding exaggeration, text labels, watermark, brand logos, front knee collapsing inward, heel lifted, rounded back, severe lumbar arch, rear foot actively pushing, dumbbells, barbell, kettlebell, extra limbs, deformed joints.

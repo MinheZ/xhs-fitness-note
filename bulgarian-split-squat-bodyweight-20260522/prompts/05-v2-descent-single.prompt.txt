@@ -1,0 +1,22 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical single-action coaching illustration
+Primary request: Create one large single-frame image showing the controlled descent phase of a bodyweight Bulgarian split squat, using a virtual athletic training mannequin with transparent anatomical muscle overlays and force lines.
+
+Scene/backdrop: clean bright home-gym or studio, plain light background, one stable low bench behind the subject, no weights, no brand logos.
+
+Subject: one gender-neutral 3D athletic training mannequin in the descent phase. Rear foot top rests lightly on the bench. Front foot is fully planted. Front hip and front knee are flexing together. Front knee tracks in the same direction as the toes. Torso has a slight forward inclination but the spine remains neutral. Pelvis stays mostly level.
+
+Anatomical overlay: semi-transparent non-gory muscle visualization. Highlight the front-leg quadriceps and gluteus maximus in muted orange, showing active control during descent. Highlight gluteus medius/minimus at the front-side hip as pelvic stabilizers. Show adductors, hamstrings, calf stabilizers, and core stabilizers faintly.
+
+Force and guide lines: add a downward motion arrow beside the pelvis to show controlled lowering. Add a blue alignment line from front hip to knee to foot. Add a ground-reaction-force arrow from the front foot upward. Add small curved arrows at the front hip and knee to show controlled flexion. Use visual symbols only, no words.
+
+Composition: one mannequin only, full body, side-front 45-degree view, large figure occupying most of the frame, clear bench and foot relationship, blank space for later Chinese annotations. No text in the image.
+
+Style: polished sports medicine education poster, virtual anatomical fitness dummy, clean 3D illustration, professional coaching diagram.
+
+Lighting: even soft studio lighting.
+Palette: neutral white/gray background, muscles in muted orange and purple, blue guide lines, subtle downward arrow.
+
+Constraints: anatomically plausible, controlled descent, front heel remains down, rear foot passive, self-weight only, no equipment, no knee valgus, no rounded back, no gore, no watermark.
+
+Negative: four-panel layout, multiple mannequins, photorealistic human skin, blood, organs, dumbbells, barbell, kettlebell, rear foot pushing hard, front heel lifted, twisted pelvis, text artifacts, extra limbs, impossible joint angles.

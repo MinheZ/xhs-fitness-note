@@ -1,0 +1,21 @@
+[
+  {
+    "src": "images/source.png",
+    "out": "images/publish-v1/01-example.png",
+    "title": "起始姿势",
+    "tip": "前脚踩稳，躯干保持可控",
+    "mode": "blue",
+    "labels": [
+      {
+        "text": "前脚压力",
+        "x": 92,
+        "y": 1080
+      },
+      {
+        "text": "髋膝同向",
+        "x": 610,
+        "y": 590
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+Use case: scientific-educational
+Asset type: Xiaohongshu fitness note image, 4:5 vertical educational illustration
+Primary request: Create an accurate educational anatomical overlay image for the Romanian deadlift bottom position.
+Scene/backdrop: clean bright gym studio, plain light background, no brand logos.
+Subject: one athletic adult human figure, side view, hip hinged with torso inclined forward, hips pushed back, knees slightly bent, shins nearly vertical, spine neutral from head to pelvis, barbell sliding close along the legs just below the knees or mid-shin depending on mobility.
+Style: polished semi-realistic sports medicine illustration, simplified transparent muscle overlay, clean anatomy, non-gory, professional coaching poster.
+Composition: full body side view, include a clear blue line along neutral spine, a curved arrow at the hip joint, and highlighted muscle regions.
+Muscle emphasis: gluteus maximus, hamstrings, adductor magnus, and erector spinae/core stabilizers. Make hamstrings and gluteus maximus most prominent.
+Lighting: even soft studio lighting.
+Palette: neutral white/gray background, target muscles highlighted in muted red/orange, stabilizers in soft purple, posture guide lines in blue.
+Text: no text in the image. Leave blank space for labels to be added later.
+Constraints: anatomically plausible, educational not medical diagnosis, no gore, no transparent skin horror effect, keep bar close to body, show knee micro-bend and hip hinge clearly.
+Negative: rounded lumbar spine, deep squat, knees far forward, barbell far from legs, looking up, hyperextension, text artifacts, watermark.
