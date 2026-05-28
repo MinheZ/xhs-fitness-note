@@ -1,0 +1,123 @@
+[
+  {
+    "src": "images/v3-cn-00-cover.png",
+    "out": "images/publish-v3/00-cover.png",
+    "mode": "blue",
+    "title": "俯卧撑不只练手臂",
+    "title_size": 50,
+    "label_size": 27,
+    "tip_size": 26,
+    "labels": [
+      {"text": "胸肌主导", "x": 76, "y": 130},
+      {"text": "核心稳定", "x": 76, "y": 198},
+      {"text": "手掌推地", "x": 76, "y": 266}
+    ],
+    "tip": "先看动作质量，再加次数"
+  },
+  {
+    "src": "images/v3-cn-01-start-position-single.png",
+    "out": "images/publish-v3/01-start-position.png",
+    "mode": "blue",
+    "title": "起始：身体一条线",
+    "title_size": 46,
+    "label_size": 26,
+    "tip_size": 25,
+    "labels": [
+      {"text": "双手略宽于肩", "x": 68, "y": 150},
+      {"text": "核心收紧", "x": 68, "y": 220},
+      {"text": "臀部别松", "x": 68, "y": 290}
+    ],
+    "tip": "先把身体稳住，再开始下放"
+  },
+  {
+    "src": "images/v3-cn-02-descent-single.png",
+    "out": "images/publish-v3/02-descent.png",
+    "mode": "blue",
+    "title": "下降：胸口靠近地面",
+    "title_size": 44,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "肘朝后外侧", "x": 68, "y": 150},
+      {"text": "小臂接近垂直", "x": 68, "y": 220},
+      {"text": "身体整体下降", "x": 68, "y": 290}
+    ],
+    "tip": "不是头先点地，也不是腰先掉"
+  },
+  {
+    "src": "images/v3-cn-03-bottom-single.png",
+    "out": "images/publish-v3/03-bottom.png",
+    "mode": "blue",
+    "title": "底部：保持可控",
+    "title_size": 46,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "胸口接近地面", "x": 68, "y": 150},
+      {"text": "胸肌主发力", "x": 68, "y": 220},
+      {"text": "肩肘腕对齐", "x": 68, "y": 290}
+    ],
+    "tip": "可控深度优先，不要趴地硬撑"
+  },
+  {
+    "src": "images/v3-cn-04-ascent-single.png",
+    "out": "images/publish-v3/04-ascent.png",
+    "mode": "blue",
+    "title": "推起：手掌推地",
+    "title_size": 46,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "胸肌发力", "x": 68, "y": 150},
+      {"text": "肱三头肌协同", "x": 68, "y": 220},
+      {"text": "身体整体上推", "x": 68, "y": 290}
+    ],
+    "tip": "不要只抬头，也不要腰先起来"
+  },
+  {
+    "src": "images/v3-cn-05-top-elbow-angle-single.png",
+    "out": "images/publish-v3/05-top-elbow-angle.png",
+    "mode": "blue",
+    "title": "俯视：肘别打开成T字",
+    "title_size": 42,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "大臂约30-45度", "x": 64, "y": 150},
+      {"text": "肘朝后外侧", "x": 64, "y": 220},
+      {"text": "左右基本对称", "x": 64, "y": 290}
+    ],
+    "tip": "角度是训练提示，不是死卡数字"
+  },
+  {
+    "src": "images/v3-cn-06-head-view-hand-width-single.png",
+    "out": "images/publish-v3/06-head-view-hand-width.png",
+    "mode": "blue",
+    "title": "头部方向：看手距",
+    "title_size": 44,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "略宽于肩", "x": 68, "y": 150},
+      {"text": "左右对称", "x": 68, "y": 220},
+      {"text": "掌根压稳", "x": 68, "y": 290}
+    ],
+    "tip": "手距先求稳定，不要盲目加宽"
+  },
+  {
+    "src": "images/v3-cn-07-common-mistakes-collage.png",
+    "out": "images/publish-v3/07-common-mistakes.png",
+    "mode": "red",
+    "title": "4个常见错误",
+    "title_size": 48,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "塌腰", "x": 58, "y": 320},
+      {"text": "撅臀", "x": 570, "y": 320},
+      {"text": "肘外展", "x": 58, "y": 875},
+      {"text": "耸肩探头", "x": 570, "y": 875}
+    ],
+    "tip": "先修动作，再加次数"
+  }
+]

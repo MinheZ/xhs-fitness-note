@@ -1,0 +1,78 @@
+[
+  {
+    "src": "images/00-cover.png",
+    "out": "images/publish-v2/00-cover.png",
+    "mode": "blue",
+    "title": "俯卧撑不只练手臂",
+    "title_size": 50,
+    "label_size": 28,
+    "tip_size": 28,
+    "labels": [
+      {"text": "3个视角看标准动作", "x": 82, "y": 128},
+      {"text": "手距 / 肘角度 / 身体线", "x": 82, "y": 198}
+    ],
+    "tip": "先看动作质量，再加次数"
+  },
+  {
+    "src": "images/01-side-sequence.png",
+    "out": "images/publish-v2/01-side-sequence.png",
+    "mode": "blue",
+    "title": "侧视看身体线",
+    "title_size": 50,
+    "label_size": 26,
+    "tip_size": 26,
+    "labels": [
+      {"text": "核心收紧", "x": 70, "y": 735},
+      {"text": "胸口下放", "x": 305, "y": 735},
+      {"text": "小臂接近垂直", "x": 535, "y": 735},
+      {"text": "身体整体上下", "x": 690, "y": 1015}
+    ],
+    "tip": "不要腰先掉，也不要只点头"
+  },
+  {
+    "src": "images/02-v2-top-elbow-angle.png",
+    "out": "images/publish-v2/02-top-elbow-angle.png",
+    "mode": "blue",
+    "title": "俯视看肘角度",
+    "title_size": 50,
+    "label_size": 27,
+    "tip_size": 26,
+    "labels": [
+      {"text": "大臂与躯干约30-45度", "x": 66, "y": 175},
+      {"text": "手掌略宽于肩", "x": 66, "y": 245},
+      {"text": "不要打开成T字", "x": 66, "y": 315}
+    ],
+    "tip": "肘朝后外侧，肩更容易稳定"
+  },
+  {
+    "src": "images/03-head-view-hand-width.png",
+    "out": "images/publish-v2/03-head-view-hand-width.png",
+    "mode": "blue",
+    "title": "从头部方向看手距",
+    "title_size": 46,
+    "label_size": 27,
+    "tip_size": 26,
+    "labels": [
+      {"text": "双手略宽于肩", "x": 70, "y": 170},
+      {"text": "左右对称", "x": 70, "y": 238},
+      {"text": "手指张开，掌根压稳", "x": 70, "y": 306}
+    ],
+    "tip": "手距先求稳定，不要盲目加宽"
+  },
+  {
+    "src": "images/04-common-mistakes-collage.png",
+    "out": "images/publish-v2/04-common-mistakes-collage.png",
+    "mode": "red",
+    "title": "4个常见错误",
+    "title_size": 48,
+    "label_size": 27,
+    "tip_size": 26,
+    "labels": [
+      {"text": "塌腰", "x": 58, "y": 322},
+      {"text": "撅臀", "x": 572, "y": 322},
+      {"text": "肘外展", "x": 58, "y": 875},
+      {"text": "耸肩探头", "x": 572, "y": 875}
+    ],
+    "tip": "先修动作，再加次数"
+  }
+]
