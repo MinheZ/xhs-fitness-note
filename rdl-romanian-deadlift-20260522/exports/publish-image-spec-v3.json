@@ -1,0 +1,108 @@
+[
+  {
+    "src": "images/v3-cn-00-cover.png",
+    "out": "images/publish-v3/00-cover.png",
+    "mode": "blue",
+    "title": "RDL不是深蹲",
+    "title_size": 50,
+    "label_size": 27,
+    "tip_size": 26,
+    "labels": [
+      {"text": "髋铰链", "x": 68, "y": 150},
+      {"text": "臀腿后侧", "x": 68, "y": 220},
+      {"text": "重量贴腿", "x": 68, "y": 290}
+    ],
+    "tip": "先练动作路线，再加重量"
+  },
+  {
+    "src": "images/v3-cn-01-start-position.png",
+    "out": "images/publish-v3/01-start-position.png",
+    "mode": "blue",
+    "title": "起始：站稳再下放",
+    "title_size": 44,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "站距约髋宽", "x": 64, "y": 150},
+      {"text": "核心收住", "x": 64, "y": 220},
+      {"text": "重量贴腿", "x": 64, "y": 290}
+    ],
+    "tip": "背保持中立，膝盖只微微弯"
+  },
+  {
+    "src": "images/v3-cn-02-hip-hinge-descent.png",
+    "out": "images/publish-v3/02-hip-hinge-descent.png",
+    "mode": "blue",
+    "title": "下降：屁股向后",
+    "title_size": 46,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "髋向后折", "x": 64, "y": 150},
+      {"text": "小腿接近垂直", "x": 64, "y": 220},
+      {"text": "杠铃贴腿", "x": 64, "y": 290}
+    ],
+    "tip": "不是膝盖一直向前蹲"
+  },
+  {
+    "src": "images/v3-cn-03-bottom-position.png",
+    "out": "images/publish-v3/03-bottom-position.png",
+    "mode": "blue",
+    "title": "底部：有效深度",
+    "title_size": 46,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "腿后侧拉伸", "x": 64, "y": 150},
+      {"text": "脊柱中立", "x": 64, "y": 220},
+      {"text": "别为了触地弓背", "x": 64, "y": 290}
+    ],
+    "tip": "能控制的位置，才是你的有效深度"
+  },
+  {
+    "src": "images/v3-cn-04-stand-up.png",
+    "out": "images/publish-v3/04-stand-up.png",
+    "mode": "blue",
+    "title": "起身：髋向前送",
+    "title_size": 46,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "脚跟踩稳", "x": 64, "y": 150},
+      {"text": "臀腿发力", "x": 64, "y": 220},
+      {"text": "站直即可", "x": 64, "y": 290}
+    ],
+    "tip": "不要顶端用腰往后仰"
+  },
+  {
+    "src": "images/v3-cn-05-front-view-bar-path.png",
+    "out": "images/publish-v3/05-front-view-bar-path.png",
+    "mode": "blue",
+    "title": "正面：重量别偏",
+    "title_size": 46,
+    "label_size": 25,
+    "tip_size": 25,
+    "labels": [
+      {"text": "左右对称", "x": 64, "y": 150},
+      {"text": "脚掌压稳", "x": 64, "y": 220},
+      {"text": "膝盖稳定", "x": 64, "y": 290}
+    ],
+    "tip": "正面看路线，不是死锁膝盖"
+  },
+  {
+    "src": "images/v3-cn-06-common-mistakes.png",
+    "out": "images/publish-v3/06-common-mistakes.png",
+    "mode": "red",
+    "title": "4个常见错误",
+    "title_size": 48,
+    "label_size": 24,
+    "tip_size": 25,
+    "labels": [
+      {"text": "弓背下放", "x": 58, "y": 310},
+      {"text": "做成深蹲", "x": 570, "y": 310},
+      {"text": "重量离身", "x": 58, "y": 872},
+      {"text": "顶端后仰", "x": 570, "y": 872}
+    ],
+    "tip": "先修动作，再考虑加重量"
+  }
+]
